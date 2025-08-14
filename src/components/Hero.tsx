@@ -90,7 +90,7 @@ export default function Hero() {
                 
                 {isSuccess ? (
                   <div className="bg-green-50 border border-green-200 rounded-xl p-4 text-green-700 font-medium text-center sm:text-left mx-auto sm:mx-0 max-w-md sm:max-w-none">
-                    Success! You've been added to the waitlist. Check your email for next steps.
+                    Success! You&apos;ve been added to the waitlist. Check your email for next steps.
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 mx-auto sm:mx-0 max-w-md sm:max-w-none">

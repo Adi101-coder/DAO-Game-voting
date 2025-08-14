@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import Link from 'next/link';
+
 
 export default function CommunityStats() {
   const [counts, setCounts] = useState({
@@ -47,7 +47,7 @@ export default function CommunityStats() {
     }, interval);
 
     return () => clearInterval(timer);
-  }, []);
+  }, [finalStats.members, finalStats.proposals, finalStats.tokensStaked, finalStats.gamesSupported]);
 
   const stats = [
     {

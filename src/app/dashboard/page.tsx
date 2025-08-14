@@ -41,7 +41,7 @@ export default function Dashboard() {
                 <div className="flex justify-between items-start">
                   <div>
                     <h3 className="text-lg font-bold text-slate-900">Proposal #{item}: New Game Feature</h3>
-                    <p className="text-slate-600 mt-1">Add multiplayer support to the platform's flagship game</p>
+                    <p className="text-slate-600 mt-1">Add multiplayer support to the platform&apos;s flagship game</p>
                   </div>
                   <div className="bg-green-100 text-green-800 text-xs font-bold px-3 py-1 rounded-full">Active</div>
                 </div>

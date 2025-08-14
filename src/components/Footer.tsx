@@ -5,10 +5,10 @@ import Link from 'next/link';
 export default function Footer() {
   const footerLinks = {
     "Product": [
-      { name: "DAO Platform", href: "/dashboard" },
-      { name: "Token Economics", href: "/docs#rewards" },
-      { name: "Governance", href: "/docs#governance" },
-      { name: "Roadmap", href: "/docs" }
+      { name: "DAO Platform", href: "/dashboard", external: false },
+      { name: "Token Economics", href: "/docs#rewards", external: false },
+      { name: "Governance", href: "/docs#governance", external: false },
+      { name: "Roadmap", href: "/docs", external: false }
     ],
     "Community": [
       { name: "Discord", href: "https://discord.com", external: true },
@@ -17,16 +17,16 @@ export default function Footer() {
       { name: "Medium", href: "https://medium.com", external: true }
     ],
     "Resources": [
-      { name: "Documentation", href: "/docs" },
-      { name: "Whitepaper", href: "/docs" },
-      { name: "API", href: "/docs" },
-      { name: "Help Center", href: "/docs#faq" }
+      { name: "Documentation", href: "/docs", external: false },
+      { name: "Whitepaper", href: "/docs", external: false },
+      { name: "API", href: "/docs", external: false },
+      { name: "Help Center", href: "/docs#faq", external: false }
     ],
     "Legal": [
-      { name: "Privacy Policy", href: "/docs" },
-      { name: "Terms of Service", href: "/docs" },
-      { name: "Cookie Policy", href: "/docs" },
-      { name: "Disclaimer", href: "/docs" }
+      { name: "Privacy Policy", href: "/docs", external: false },
+      { name: "Terms of Service", href: "/docs", external: false },
+      { name: "Cookie Policy", href: "/docs", external: false },
+      { name: "Disclaimer", href: "/docs", external: false }
     ]
   };
 
